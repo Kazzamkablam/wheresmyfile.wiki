@@ -17,4 +17,6 @@ Once you have created entry, you can access your file simply by selecting it fro
 
 To add or update file simply press the corresponding button and you will be greeted with file details menu, if you are updating it will be already filled with file information. Simply enter file name and hit browse to search your computer for the required file using standard file browser.
 
+### Deleting entries
+
 Should you wish to delete file, select the entry from the list and press delete button.
