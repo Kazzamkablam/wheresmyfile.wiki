@@ -4,3 +4,10 @@
 ![Login](https://github.com/Kazzamkablam/wheresmyfile/blob/master/wiki/login.jpg)
 
 Using login screen you can either log in or create a new user, simply type your username and password you wish to use and hit register if you wish to create new user, should you already have an account enter your login details and hit login.
+
+## Main screen
+![Main](https://github.com/Kazzamkablam/wheresmyfile/blob/master/wiki/main.jpg)
+
+Once you have successfully logged in you will be greeted with programs main screen, here you can do all the required functions such as creating new entries, updating entries or deleting entries.
+
+Once you have created entry, you can access your file simply by selecting it from list and doubleclicking on it's name, or alternatively pressing Open File button.
