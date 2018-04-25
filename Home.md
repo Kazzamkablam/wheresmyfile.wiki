@@ -9,6 +9,6 @@ Purpose of this program is to act as one centralized location for remembering al
 
 * [Installation instructions](../wiki/Installation)
 * [Key functionality](../wiki/Key-functionality)
-* Usage instructions
+* [Usage instructions](../wiki/Usage-instructions)
 
 
