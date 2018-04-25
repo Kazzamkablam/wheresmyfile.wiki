@@ -7,8 +7,8 @@ Purpose of this program is to act as one centralized location for remembering al
 ***
 ## Quick instructions how to use the program:
 
-Installation instructions
-Key functionality
-Usage instructions
+* Installation instructions
+* Key functionality
+* Usage instructions
 
 
